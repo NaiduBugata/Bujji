@@ -1,0 +1,22 @@
+# Secrets — never commit these
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+env/
+venv/
+
+# FAISS cache
+data/.cache/
+
+# Audio temp files
+output.wav
+output.mp3
+*.tmp.wav
+*.tmp.mp3
+
+# Logs
+*.log

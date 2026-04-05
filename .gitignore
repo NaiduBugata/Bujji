@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+build/
+dist/
+.next/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Project specific exclusions
+folder_reports/
+vis/data/
+vis/__pycache__/
+vis/backend/__pycache__/
+vis/agent/__pycache__/
+vis/retrieval/__pycache__/
+vis/rag_engine/__pycache__/
+vis/logs/
+vis/*.log
+
+# Keep these folders
+!/vis/client/
+!/vis/backend/
+!/vis/agent/
+!/media/

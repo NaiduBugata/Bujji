@@ -1,0 +1,7 @@
+e99eab006e5bece188a55c38acca113a7fb33f0dd636776aef5d541335651ae6
+sentence-transformers/all-MiniLM-L6-v2
+cross-encoder/ms-marco-MiniLM-L-6-v2
+200
+400
+2
+10
